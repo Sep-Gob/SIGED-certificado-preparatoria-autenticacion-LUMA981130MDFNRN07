@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LUMA981130MDFNRN07
+LUMA981130MDFNRN07
